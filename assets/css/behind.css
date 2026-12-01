@@ -1,0 +1,11 @@
+/* "Behind the Project" disclosure inside each project card */
+.project-behind{margin-top:1.1rem;padding-top:.9rem;border-top:1px solid var(--nav-border)}
+.project-behind summary{display:flex;align-items:center;justify-content:space-between;gap:.75rem;cursor:pointer;list-style:none;font-size:.88rem;font-weight:700;color:var(--accent);user-select:none}
+.project-behind summary::-webkit-details-marker{display:none}
+.project-behind summary::after{content:"+";font-size:1.2rem;line-height:1;font-weight:500;transition:transform .25s ease}
+.project-behind[open] summary::after{content:"\2212"}
+.project-behind summary:hover{color:var(--text-main)}
+.project-behind p{margin:.7rem 0 0;font-size:.9rem;line-height:1.75;color:var(--text-muted)}
+.project-behind[open] p{animation:behindIn .3s ease}
+@keyframes behindIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.project-behind[open] p{animation:none}}

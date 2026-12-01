@@ -128,7 +128,7 @@ if (contactForm) {
     const subject = encodeURIComponent(`Portfolio message from ${name}`);
     const body = encodeURIComponent(`${message}\n\n- ${name} (${email})`);
 
-    formStatus.textContent = "Opening your email app...";
+    formStatus.textContent = window.i18n ? window.i18n.t("opening") : "Opening your email app...";
     formStatus.className = "form-status success";
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
     contactForm.reset();
