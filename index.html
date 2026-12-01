@@ -31,7 +31,9 @@
     </script>
     <script>
       try {
-        var l = localStorage.getItem("lang") || ((navigator.language || "").slice(0, 2) === "ar" ? "ar" : "en");
+        var l =
+          localStorage.getItem("lang") ||
+          ((navigator.language || "").slice(0, 2) === "ar" ? "ar" : "en");
         document.documentElement.lang = l;
         document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
       } catch (e) {}
@@ -97,11 +99,19 @@
         </div>
 
         <div class="nav-controls">
-          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language">عربي</button>
+          <button
+            class="lang-toggle"
+            id="lang-toggle"
+            type="button"
+            aria-label="Switch language"
+          >
+            عربي
+          </button>
           <button
             class="theme-toggle"
             id="theme-toggle"
-            aria-label="Toggle Theme" data-i18n-aria="a0"
+            aria-label="Toggle Theme"
+            data-i18n-aria="a0"
           >
             <svg
               id="theme-icon"
@@ -117,7 +127,8 @@
           <button
             class="mobile-toggle"
             id="mobile-toggle"
-            aria-label="Toggle Menu" data-i18n-aria="a1"
+            aria-label="Toggle Menu"
+            data-i18n-aria="a1"
             aria-expanded="false"
             aria-controls="nav-links"
           >
@@ -150,9 +161,11 @@
       <section id="home" class="portfolio-section home-section">
         <section class="hero">
           <div class="hero-content">
-            <span class="hero-subtitle" data-i18n="k7">Front-End | WordPress | React</span>
+            <span class="hero-subtitle" data-i18n="k7"
+              >Front-End | WordPress | React</span
+            >
             <h1 class="hero-title" data-i18n="hero.title">
-              Hi, I'm <span class="grad-text">Ebraam Emad.</span>
+              Hi, I'm <span class="grad-text">Ebraam Emad</span>
             </h1>
             <p class="hero-desc" data-i18n="k8">
               Front-End Developer and MIS student crafting high-performance,
@@ -178,13 +191,16 @@
                   <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
-              <a href="#contact" class="btn-secondary" data-i18n="k10">Let's Talk</a>
+              <a href="#contact" class="btn-secondary" data-i18n="k10"
+                >Let's Talk</a
+              >
             </div>
           </div>
           <div class="hero-image-wrapper">
             <img
               src="assets/images/profile.jpg"
-              alt="Portrait of Ebraam Emad" data-i18n-alt="a4"
+              alt="Portrait of Ebraam Emad"
+              data-i18n-alt="a4"
               class="hero-image"
               width="400"
               height="400"
@@ -204,7 +220,8 @@
               <div class="image-stack">
                 <img
                   src="assets/images/about.jpeg"
-                  alt="Ebraam Emad outdoors" data-i18n-alt="a5"
+                  alt="Ebraam Emad outdoors"
+                  data-i18n-alt="a5"
                   class="stack-img main-img"
                   loading="lazy"
                 />
@@ -229,12 +246,16 @@
                 working proficiency) and Spanish (learning).
               </p>
 
-              <h2 class="section-heading mt-2" data-i18n="k16">Experience &amp; Education</h2>
+              <h2 class="section-heading mt-2" data-i18n="k16">
+                Experience &amp; Education
+              </h2>
               <div class="experience-list">
                 <div class="exp-item reveal-item">
                   <span class="exp-year" data-i18n="k17">In Progress</span>
                   <div class="exp-details">
-                    <h3 data-i18n="k19">Bachelor of Management Information Systems</h3>
+                    <h3 data-i18n="k19">
+                      Bachelor of Management Information Systems
+                    </h3>
                     <p data-i18n="k20">
                       University, Egypt — Object-Oriented Programming (C++),
                       Enterprise Information Systems, Operations Research,
@@ -256,7 +277,9 @@
                 </div>
               </div>
 
-              <h2 class="section-heading mt-2" data-i18n="k23">Community Work</h2>
+              <h2 class="section-heading mt-2" data-i18n="k23">
+                Community Work
+              </h2>
               <p class="section-text" data-i18n="k24">
                 I've built web platforms for church schools and educational
                 projects, including a servant-training portal with QR
@@ -327,7 +350,9 @@
             </ul>
           </div>
           <div class="stack-group">
-            <h2 class="stack-title" data-i18n="k30">Libraries &amp; Frameworks</h2>
+            <h2 class="stack-title" data-i18n="k30">
+              Libraries &amp; Frameworks
+            </h2>
             <ul class="stack-grid">
               <li class="stack-tile reveal-item" style="--brand: #61dafb">
                 <img
@@ -536,16 +561,24 @@
 
       <section id="projects" class="portfolio-section page-main">
         <div class="page-container reveal">
-          <span class="section-eyebrow" data-i18n="k35">03 &mdash; Projects</span>
+          <span class="section-eyebrow" data-i18n="k35"
+            >03 &mdash; Projects</span
+          >
           <h1 class="page-title" data-i18n="k36">Selected Works.</h1>
 
-          <div class="filters" role="group" aria-label="Filter projects" data-i18n-aria="a2">
+          <div
+            class="filters"
+            role="group"
+            aria-label="Filter projects"
+            data-i18n-aria="a2"
+          >
             <button
               type="button"
               class="filter-btn active"
               data-filter="all"
               aria-pressed="true"
-             data-i18n="k37">
+              data-i18n="k37"
+            >
               All
             </button>
             <button
@@ -553,16 +586,26 @@
               class="filter-btn"
               data-filter="web"
               aria-pressed="false"
-             data-i18n="k38">
+              data-i18n="k38"
+            >
               Websites
             </button>
-            <button type="button" class="filter-btn" data-filter="edu" aria-pressed="false" data-i18n="k39">Educational</button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="edu"
+              aria-pressed="false"
+              data-i18n="k39"
+            >
+              Educational
+            </button>
             <button
               type="button"
               class="filter-btn"
               data-filter="app"
               aria-pressed="false"
-             data-i18n="k40">
+              data-i18n="k40"
+            >
               Apps
             </button>
             <button
@@ -570,7 +613,8 @@
               class="filter-btn"
               data-filter="library"
               aria-pressed="false"
-             data-i18n="k41">
+              data-i18n="k41"
+            >
               Libraries
             </button>
           </div>
@@ -580,7 +624,8 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/st-mark.webp"
-                  alt="St. Mark School screenshot" data-i18n-alt="c-st-mark-school"
+                  alt="St. Mark School screenshot"
+                  data-i18n-alt="c-st-mark-school"
                   class="project-img"
                   width="800"
                   height="500"
@@ -628,7 +673,13 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-st-mark">A platform for Mar Marcos School, which trains and prepares church servants. I built it as a multi-page Arabic RTL site on Firebase, with role-based access, QR attendance and grade cards, plus pages for lectures, Coptic, hymns and evening prayer.</p>
+                  <p data-i18n="b-st-mark">
+                    A platform for Mar Marcos School, which trains and prepares
+                    church servants. I built it as a multi-page Arabic RTL site
+                    on Firebase, with role-based access, QR attendance and grade
+                    cards, plus pages for lectures, Coptic, hymns and evening
+                    prayer.
+                  </p>
                 </details>
               </div>
             </div>
@@ -637,7 +688,8 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/bero-world.webp"
-                  alt="Bero World screenshot" data-i18n-alt="c-bero-world"
+                  alt="Bero World screenshot"
+                  data-i18n-alt="c-bero-world"
                   class="project-img"
                   width="800"
                   height="500"
@@ -684,7 +736,13 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-bero-world">A personal corner of the web built around sharing life: books I'm reading, games I'm playing, stories and events. The look comes from a clean illustrated hero, simple navigation to Articles, Gallery and Features, and an angled section break.</p>
+                  <p data-i18n="b-bero-world">
+                    A personal corner of the web built around sharing life:
+                    books I'm reading, games I'm playing, stories and events.
+                    The look comes from a clean illustrated hero, simple
+                    navigation to Articles, Gallery and Features, and an angled
+                    section break.
+                  </p>
                 </details>
               </div>
             </div>
@@ -693,7 +751,8 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/kasper.webp"
-                  alt="Kasper screenshot" data-i18n-alt="c-kasper"
+                  alt="Kasper screenshot"
+                  data-i18n-alt="c-kasper"
                   class="project-img"
                   width="800"
                   height="500"
@@ -740,7 +799,12 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-kasper">An agency-style site with the tagline "We Make Art". The focus is atmosphere: a full-screen dark forest hero with an owl, a translucent teal text block and a minimal menu with a search icon.</p>
+                  <p data-i18n="b-kasper">
+                    An agency-style site with the tagline "We Make Art". The
+                    focus is atmosphere: a full-screen dark forest hero with an
+                    owl, a translucent teal text block and a minimal menu with a
+                    search icon.
+                  </p>
                 </details>
               </div>
             </div>
@@ -749,7 +813,8 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/coffee-house.webp"
-                  alt="Coffee House screenshot" data-i18n-alt="c-coffee-house"
+                  alt="Coffee House screenshot"
+                  data-i18n-alt="c-coffee-house"
                   class="project-img"
                   width="800"
                   height="500"
@@ -796,7 +861,12 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-coffee-house">A landing page for a coffee house with a warm cream-and-brown palette, a bold condensed headline and a splashing-cup hero image. About, Menu and Testimonials sections carry the brand story.</p>
+                  <p data-i18n="b-coffee-house">
+                    A landing page for a coffee house with a warm
+                    cream-and-brown palette, a bold condensed headline and a
+                    splashing-cup hero image. About, Menu and Testimonials
+                    sections carry the brand story.
+                  </p>
                 </details>
               </div>
             </div>
@@ -805,7 +875,8 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/caffeine-corner.webp"
-                  alt="Caffeine Corner screenshot" data-i18n-alt="c-caffeine-corner"
+                  alt="Caffeine Corner screenshot"
+                  data-i18n-alt="c-caffeine-corner"
                   class="project-img"
                   width="800"
                   height="500"
@@ -852,7 +923,12 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-caffeine-corner">A dark, gold-accented landing page for a specialty coffee roaster, built around ordering: an Order now button in the header and hero, links to Blends, Origins, Cafe and Apparel, and three quick icons for ordering, roasting and shipping.</p>
+                  <p data-i18n="b-caffeine-corner">
+                    A dark, gold-accented landing page for a specialty coffee
+                    roaster, built around ordering: an Order now button in the
+                    header and hero, links to Blends, Origins, Cafe and Apparel,
+                    and three quick icons for ordering, roasting and shipping.
+                  </p>
                 </details>
               </div>
             </div>
@@ -861,7 +937,8 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/my-card.webp"
-                  alt="My Card screenshot" data-i18n-alt="c-my-card"
+                  alt="My Card screenshot"
+                  data-i18n-alt="c-my-card"
                   class="project-img"
                   width="800"
                   height="500"
@@ -907,7 +984,12 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-my-card">My personal digital business card: one glowing neon card with my photo, name, role and quick links to Facebook, Instagram and WhatsApp. A small project to practice CSS gradients, glow effects and clean centering.</p>
+                  <p data-i18n="b-my-card">
+                    My personal digital business card: one glowing neon card
+                    with my photo, name, role and quick links to Facebook,
+                    Instagram and WhatsApp. A small project to practice CSS
+                    gradients, glow effects and clean centering.
+                  </p>
                 </details>
               </div>
             </div>
@@ -916,14 +998,17 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/resha.webp"
-                  alt="Rēsha screenshot" data-i18n-alt="c-rēsha"
+                  alt="Rēsha screenshot"
+                  data-i18n-alt="c-rēsha"
                   class="project-img"
                   width="800"
                   height="500"
                   loading="lazy"
                 />
                 <div class="project-overlay">
-                  <span class="project-status-overlay" data-i18n="k42">Details on request</span>
+                  <span class="project-status-overlay" data-i18n="k42"
+                    >Details on request</span
+                  >
                 </div>
               </div>
               <div class="project-info">
@@ -939,7 +1024,14 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-resha">A desktop system for running a PlayStation café, built with Electron. The dashboard shows every room live with a running timer, player type and hourly price, and staff can add orders, pause, transfer a session, print a receipt or end it, with a separate manager panel. Arabic RTL, dark with gold accents.</p>
+                  <p data-i18n="b-resha">
+                    A desktop system for running a PlayStation café, built with
+                    Electron. The dashboard shows every room live with a running
+                    timer, player type and hourly price, and staff can add
+                    orders, pause, transfer a session, print a receipt or end
+                    it, with a separate manager panel. Arabic RTL, dark with
+                    gold accents.
+                  </p>
                 </details>
               </div>
             </div>
@@ -948,14 +1040,38 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/bero-ui.webp"
-                  alt="Bero UI Library screenshot" data-i18n-alt="c-bero-ui-library"
+                  alt="Bero UI Library screenshot"
+                  data-i18n-alt="c-bero-ui-library"
                   class="project-img"
                   width="800"
                   height="500"
                   loading="lazy"
                 />
                 <div class="project-overlay">
-                  <a href="https://github.com/ebraam1-4/bero-library" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a>
+                  <a
+                    href="https://github.com/ebraam1-4/bero-library"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
                 </div>
               </div>
               <div class="project-info">
@@ -971,7 +1087,13 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-bero-ui">Bero Library is my own component library, shown as an Arabic RTL dashboard with search and categories. It holds 200 ready-to-copy components across plain CSS, Bootstrap, Tailwind, interactive pieces, borders and animations, each one previewable before you take the code.</p>
+                  <p data-i18n="b-bero-ui">
+                    Bero Library is my own component library, shown as an Arabic
+                    RTL dashboard with search and categories. It holds 200
+                    ready-to-copy components across plain CSS, Bootstrap,
+                    Tailwind, interactive pieces, borders and animations, each
+                    one previewable before you take the code.
+                  </p>
                 </details>
               </div>
             </div>
@@ -980,18 +1102,23 @@
               <div class="project-img-wrapper">
                 <img
                   src="assets/images/covers/cruds.webp"
-                  alt="CRUDS Product Manager screenshot" data-i18n-alt="c-cruds-product-manager"
+                  alt="CRUDS Product Manager screenshot"
+                  data-i18n-alt="c-cruds-product-manager"
                   class="project-img"
                   width="800"
                   height="500"
                   loading="lazy"
                 />
                 <div class="project-overlay">
-                  <span class="project-status-overlay" data-i18n="k42">Details on request</span>
+                  <span class="project-status-overlay" data-i18n="k42"
+                    >Details on request</span
+                  >
                 </div>
               </div>
               <div class="project-info">
-                <h2 class="project-title" data-i18n="k48">CRUDS Product Manager</h2>
+                <h2 class="project-title" data-i18n="k48">
+                  CRUDS Product Manager
+                </h2>
                 <p class="project-desc" data-i18n="k57">
                   Interactive product management app built with vanilla
                   JavaScript and LocalStorage for client-side data handling.
@@ -1003,151 +1130,574 @@
                 </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-cruds">An inventory management app in Arabic, built with plain JavaScript and LocalStorage. It works out each product's total from price, taxes, ads and discount, and lets you create, update and delete items, search by title or category and clear everything, with no backend.</p>
+                  <p data-i18n="b-cruds">
+                    An inventory management app in Arabic, built with plain
+                    JavaScript and LocalStorage. It works out each product's
+                    total from price, taxes, ads and discount, and lets you
+                    create, update and delete items, search by title or category
+                    and clear everything, with no backend.
+                  </p>
                 </details>
               </div>
             </div>
-          
+
             <div class="project-card reveal-item" data-category="web">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/engage-gym.webp" alt="Engage Gym screenshot" data-i18n-alt="c-engage-gym" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/Gym" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/engage-gym.webp"
+                  alt="Engage Gym screenshot"
+                  data-i18n-alt="c-engage-gym"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/Gym"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
                 <h2 class="project-title" data-i18n="k66">Engage Gym</h2>
-                <p class="project-desc" data-i18n="k67">Multi-page fitness club website with training programs, trainer profiles, membership plans and a blog.</p>
-                <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+                <p class="project-desc" data-i18n="k67">
+                  Multi-page fitness club website with training programs,
+                  trainer profiles, membership plans and a blog.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span
+                  ><span class="tag">JavaScript</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-engage-gym">A website for a fitness studio, whose copy positions it as a Las Vegas gym. It has a bold dark hero with red angled buttons, and sections for programs, trainers, membership plans, reviews, a BMI calculator and a blog across several pages.</p>
+                  <p data-i18n="b-engage-gym">
+                    A website for a fitness studio, whose copy positions it as a
+                    Las Vegas gym. It has a bold dark hero with red angled
+                    buttons, and sections for programs, trainers, membership
+                    plans, reviews, a BMI calculator and a blog across several
+                    pages.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="web">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/electro-shop.webp" alt="Electro Shop screenshot" data-i18n-alt="c-electro-shop" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/electro-shop" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/electro-shop.webp"
+                  alt="Electro Shop screenshot"
+                  data-i18n-alt="c-electro-shop"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/electro-shop"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
                 <h2 class="project-title">Electro Shop</h2>
-                <p class="project-desc" data-i18n="k68">Dark-themed tech store with a product catalog, shopping cart, customer reviews and checkout flow, plus a member dashboard.</p>
-                <div class="project-tags"><span class="tag">JavaScript</span><span class="tag" data-i18n="k61">E-Commerce</span><span class="tag" data-i18n="k62">Dark Mode</span></div>
+                <p class="project-desc" data-i18n="k68">
+                  Dark-themed tech store with a product catalog, shopping cart,
+                  customer reviews and checkout flow, plus a member dashboard.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">JavaScript</span
+                  ><span class="tag" data-i18n="k61">E-Commerce</span
+                  ><span class="tag" data-i18n="k62">Dark Mode</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-electro-shop">A cyberpunk-styled tech store with a dark neon look and a light mode. It has a featured-product hero, a search bar, a cart and wishlist, a dashboard and even a spin-and-win coupon.</p>
+                  <p data-i18n="b-electro-shop">
+                    A cyberpunk-styled tech store with a dark neon look and a
+                    light mode. It has a featured-product hero, a search bar, a
+                    cart and wishlist, a dashboard and even a spin-and-win
+                    coupon.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="web">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/medcare.webp" alt="MedCare Hospital screenshot" data-i18n-alt="c-medcare-hospital" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/hospital" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/medcare.webp"
+                  alt="MedCare Hospital screenshot"
+                  data-i18n-alt="c-medcare-hospital"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/hospital"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
                 <h2 class="project-title" data-i18n="k69">MedCare Hospital</h2>
-                <p class="project-desc" data-i18n="k70">Healthcare website with medical services, specialist profiles, an emergency section, health articles and patient reviews.</p>
-                <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag" data-i18n="k63">Healthcare</span></div>
+                <p class="project-desc" data-i18n="k70">
+                  Healthcare website with medical services, specialist profiles,
+                  an emergency section, health articles and patient reviews.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span
+                  ><span class="tag" data-i18n="k63">Healthcare</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-medcare">A hospital website concept built to feel trustworthy and modern: a deep blue hero with floating cards for heart rate, next appointment and an online doctor, and a Book Appointment button, followed by services, doctors, blogs and contact.</p>
+                  <p data-i18n="b-medcare">
+                    A hospital website concept built to feel trustworthy and
+                    modern: a deep blue hero with floating cards for heart rate,
+                    next appointment and an online doctor, and a Book
+                    Appointment button, followed by services, doctors, blogs and
+                    contact.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="web">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/world-cup.webp" alt="World Cup screenshot" data-i18n-alt="c-world-cup" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/world-cup" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/world-cup.webp"
+                  alt="World Cup screenshot"
+                  data-i18n-alt="c-world-cup"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/world-cup"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
                 <h2 class="project-title" data-i18n="k71">World Cup</h2>
-                <p class="project-desc" data-i18n="k72">Interactive FIFA World Cup history site with tournament editions, statistics, legends and iconic moments, with a dark/light theme and Arabic/English labels.</p>
-                <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+                <p class="project-desc" data-i18n="k72">
+                  Interactive FIFA World Cup history site with tournament
+                  editions, statistics, legends and iconic moments, with a
+                  dark/light theme and Arabic/English labels.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span
+                  ><span class="tag">JavaScript</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-world-cup">A premium history site for the FIFA World Cup, in gold on black. It walks through editions, statistics, legends, moments and records, with headline numbers (22 editions, 2,548 goals, 211 nations), switchable color themes and an Arabic/English toggle.</p>
+                  <p data-i18n="b-world-cup">
+                    A premium history site for the FIFA World Cup, in gold on
+                    black. It walks through editions, statistics, legends,
+                    moments and records, with headline numbers (22 editions,
+                    2,548 goals, 211 nations), switchable color themes and an
+                    Arabic/English toggle.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="web">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/nails-salon.webp" alt="Mohra Nails Lounge screenshot" data-i18n-alt="c-nails-beauty-lounge" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/nalis-salon" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/nails-salon.webp"
+                  alt="Mohra Nails Lounge screenshot"
+                  data-i18n-alt="c-nails-beauty-lounge"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/nalis-salon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
-                <h2 class="project-title" data-i18n="k82">Mohra Nails Lounge</h2>
-                <p class="project-desc" data-i18n="k73">Arabic RTL website for a nail salon with an about section, works gallery, before/after results, client reviews and a price list.</p>
-                <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">RTL</span></div>
+                <h2 class="project-title" data-i18n="k82">
+                  Mohra Nails Lounge
+                </h2>
+                <p class="project-desc" data-i18n="k73">
+                  Arabic RTL website for a nail salon with an about section,
+                  works gallery, before/after results, client reviews and a
+                  price list.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span
+                  ><span class="tag">RTL</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-nails-salon">An Arabic RTL website for Mohra Nails Lounge, a nail salon, in soft pink and rose gold. It leads with a booking button and has sections for the salon, its work, before/after results, a gallery, client reviews and a price list.</p>
+                  <p data-i18n="b-nails-salon">
+                    An Arabic RTL website for Mohra Nails Lounge, a nail salon,
+                    in soft pink and rose gold. It leads with a booking button
+                    and has sections for the salon, its work, before/after
+                    results, a gallery, client reviews and a price list.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="edu">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/sant-peter.webp" alt="St. Peter &amp; St. Andrew screenshot" data-i18n-alt="c-st-peter-amp-st-andrew" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/Sant-peter" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/sant-peter.webp"
+                  alt="St. Peter &amp; St. Andrew screenshot"
+                  data-i18n-alt="c-st-peter-amp-st-andrew"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/Sant-peter"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
-                <h2 class="project-title" data-i18n="k74">St. Peter &amp; St. Andrew</h2>
-                <p class="project-desc" data-i18n="k75">Interactive Arabic lesson on Saints Peter and Andrew, from fishing for fish to fishing for souls, with illustrated sections and a final quiz.</p>
-                <div class="project-tags"><span class="tag">Tailwind CSS</span><span class="tag">JavaScript</span><span class="tag" data-i18n="k64">Quiz</span></div>
+                <h2 class="project-title" data-i18n="k74">
+                  St. Peter &amp; St. Andrew
+                </h2>
+                <p class="project-desc" data-i18n="k75">
+                  Interactive Arabic lesson on Saints Peter and Andrew, from
+                  fishing for fish to fishing for souls, with illustrated
+                  sections and a final quiz.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Tailwind CSS</span
+                  ><span class="tag">JavaScript</span
+                  ><span class="tag" data-i18n="k64">Quiz</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-sant-peter">An interactive Arabic lesson for church service on Saints Peter and Andrew, "from fishing for fish to fishing for souls". Tabs move between the two saints, a net-of-souls section and a quiz, in a sea-blue design built around the verse from Matthew 4:19.</p>
+                  <p data-i18n="b-sant-peter">
+                    An interactive Arabic lesson for church service on Saints
+                    Peter and Andrew, "from fishing for fish to fishing for
+                    souls". Tabs move between the two saints, a net-of-souls
+                    section and a quiz, in a sea-blue design built around the
+                    verse from Matthew 4:19.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="edu">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/paul-journeys.webp" alt="Paul's Missionary Journeys screenshot" data-i18n-alt="c-paul-s-missionary-journeys" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/poles-project" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/paul-journeys.webp"
+                  alt="Paul's Missionary Journeys screenshot"
+                  data-i18n-alt="c-paul-s-missionary-journeys"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/poles-project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
-                <h2 class="project-title" data-i18n="k76">Paul's Missionary Journeys</h2>
-                <p class="project-desc" data-i18n="k77">Arabic educational page covering St. Paul's three missionary journeys, his voyage to Rome and the reason behind each epistle.</p>
-                <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">RTL</span></div>
+                <h2 class="project-title" data-i18n="k76">
+                  Paul's Missionary Journeys
+                </h2>
+                <p class="project-desc" data-i18n="k77">
+                  Arabic educational page covering St. Paul's three missionary
+                  journeys, his voyage to Rome and the reason behind each
+                  epistle.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span
+                  ><span class="tag">RTL</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-paul-journeys">A study page on St. Paul's missionary journeys, written in simple colloquial Arabic. A short introduction is followed by a card for each journey, from the first to the voyage to Rome, each leading to details and a map, with a dark-mode button.</p>
+                  <p data-i18n="b-paul-journeys">
+                    A study page on St. Paul's missionary journeys, written in
+                    simple colloquial Arabic. A short introduction is followed
+                    by a card for each journey, from the first to the voyage to
+                    Rome, each leading to details and a map, with a dark-mode
+                    button.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="edu">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/anba-antonios.webp" alt="St. Anthony the Great screenshot" data-i18n-alt="c-st-anthony-the-great" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/Anba-Antonios" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/anba-antonios.webp"
+                  alt="St. Anthony the Great screenshot"
+                  data-i18n-alt="c-st-anthony-the-great"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/Anba-Antonios"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
-                <h2 class="project-title" data-i18n="k78">St. Anthony the Great</h2>
-                <p class="project-desc" data-i18n="k79">Arabic page telling the story of St. Anthony the Great.</p>
-                <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">RTL</span></div>
+                <h2 class="project-title" data-i18n="k78">
+                  St. Anthony the Great
+                </h2>
+                <p class="project-desc" data-i18n="k79">
+                  Arabic page telling the story of St. Anthony the Great.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML</span><span class="tag">CSS</span
+                  ><span class="tag">RTL</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-anba-antonios">A straightforward Arabic page on the story of Anba Antonios: his upbringing, his going out to the desert and some of his famous sayings, with icons, a link to a hymn of praise and a video.</p>
+                  <p data-i18n="b-anba-antonios">
+                    A straightforward Arabic page on the story of Anba Antonios:
+                    his upbringing, his going out to the desert and some of his
+                    famous sayings, with icons, a link to a hymn of praise and a
+                    video.
+                  </p>
                 </details>
               </div>
             </div>
 
             <div class="project-card reveal-item" data-category="app">
               <div class="project-img-wrapper">
-                <img src="assets/images/covers/yacoub-wheel.webp" alt="Yacoub's Question Wheel screenshot" data-i18n-alt="c-yacoub-s-question-wheel" class="project-img" width="800" height="500" loading="lazy" />
-                <div class="project-overlay"><a href="https://github.com/ebraam1-4/cyercel-yacoub2026" target="_blank" rel="noopener noreferrer" class="overlay-btn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg><span data-i18n="k43">View on GitHub</span></a></div>
+                <img
+                  src="assets/images/covers/yacoub-wheel.webp"
+                  alt="Yacoub's Question Wheel screenshot"
+                  data-i18n-alt="c-yacoub-s-question-wheel"
+                  class="project-img"
+                  width="800"
+                  height="500"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/ebraam1-4/cyercel-yacoub2026"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="overlay-btn"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                      ></path>
+                      <path
+                        d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                      ></path></svg
+                    ><span data-i18n="k43">View on GitHub</span></a
+                  >
+                </div>
               </div>
               <div class="project-info">
-                <h2 class="project-title" data-i18n="k80">Yacoub's Question Wheel</h2>
-                <p class="project-desc" data-i18n="k81">Arabic spin-the-wheel Bible quiz game: spin, answer a question from the chapter you land on and collect the most points.</p>
-                <div class="project-tags"><span class="tag">JavaScript</span><span class="tag" data-i18n="k65">Game</span><span class="tag">RTL</span></div>
+                <h2 class="project-title" data-i18n="k80">
+                  Yacoub's Question Wheel
+                </h2>
+                <p class="project-desc" data-i18n="k81">
+                  Arabic spin-the-wheel Bible quiz game: spin, answer a question
+                  from the chapter you land on and collect the most points.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">JavaScript</span
+                  ><span class="tag" data-i18n="k65">Game</span
+                  ><span class="tag">RTL</span>
+                </div>
                 <details class="project-behind">
                   <summary data-i18n="behind.t">Behind the Project</summary>
-                  <p data-i18n="b-yacoub-wheel">A spin-the-wheel Bible quiz in Arabic. Players spin the wheel, answer a question from the chapter it lands on, and the page tracks points, correct answers and number of questions, with a reset button, in navy and gold.</p>
+                  <p data-i18n="b-yacoub-wheel">
+                    A spin-the-wheel Bible quiz in Arabic. Players spin the
+                    wheel, answer a question from the chapter it lands on, and
+                    the page tracks points, correct answers and number of
+                    questions, with a reset button, in navy and gold.
+                  </p>
                 </details>
               </div>
             </div>
@@ -1172,12 +1722,15 @@
           style="max-width: 800px; text-align: center"
         >
           <span class="section-eyebrow" data-i18n="k83">04 &mdash; Resume</span>
-          <h1 class="page-title" style="margin-bottom: 1.5rem" data-i18n="k84">My Resume.</h1>
+          <h1 class="page-title" style="margin-bottom: 1.5rem" data-i18n="k84">
+            My Resume.
+          </h1>
 
           <p
             class="section-text"
             style="max-width: 600px; margin: 0 auto 2.5rem"
-           data-i18n="k85">
+            data-i18n="k85"
+          >
             Take a look at my qualifications and experience. You can also
             download a copy for your records.
           </p>
@@ -1226,16 +1779,22 @@
               href="assets/documents/Ebraam_Emad_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
-               data-i18n="k88">Open PDF</a>
+              data-i18n="k88"
+              >Open PDF</a
+            >
           </div>
 
-          <p class="updated-note" data-i18n="k89">Last updated: November 2026</p>
+          <p class="updated-note" data-i18n="k89">
+            Last updated: November 2026
+          </p>
         </div>
       </section>
 
       <section id="contact" class="portfolio-section page-main contact-page">
         <div class="page-container reveal">
-          <span class="section-eyebrow" data-i18n="k90">05 &mdash; Contact</span>
+          <span class="section-eyebrow" data-i18n="k90"
+            >05 &mdash; Contact</span
+          >
           <h1 class="page-title" data-i18n="k91">Let's Talk.</h1>
 
           <p class="section-text" data-i18n="k92">
@@ -1250,7 +1809,8 @@
               <p
                 class="section-text"
                 style="margin-bottom: 2.5rem; max-width: 90%"
-               data-i18n="k94">
+                data-i18n="k94"
+              >
                 Whether you're looking for a developer, have a project in mind,
                 or just want to connect, feel free to reach out. I'm always open
                 to discussing new opportunities.
@@ -1351,7 +1911,8 @@
                     margin-bottom: 1.5rem;
                     color: var(--text-main);
                   "
-                 data-i18n="k98">
+                  data-i18n="k98"
+                >
                   Send a Message
                 </h3>
 
@@ -1362,7 +1923,8 @@
                     id="name"
                     name="name"
                     class="form-control"
-                    placeholder="What's your name?" data-i18n-ph="a6"
+                    placeholder="What's your name?"
+                    data-i18n-ph="a6"
                     required
                   />
                 </div>
@@ -1374,7 +1936,8 @@
                     id="email"
                     name="email"
                     class="form-control"
-                    placeholder="Where can I reach you?" data-i18n-ph="a7"
+                    placeholder="Where can I reach you?"
+                    data-i18n-ph="a7"
                     required
                   />
                 </div>
@@ -1385,7 +1948,8 @@
                     id="message"
                     name="message"
                     class="form-control"
-                    placeholder="What would you like to discuss?" data-i18n-ph="a8"
+                    placeholder="What would you like to discuss?"
+                    data-i18n-ph="a8"
                     rows="4"
                     required
                   ></textarea>
@@ -1419,7 +1983,8 @@
 
     <footer>
       <div class="footer-left">
-        &copy; <span id="year">2026</span> <span data-i18n="footer">Ebraam Emad. All rights reserved.</span>
+        &copy; <span id="year">2026</span>
+        <span data-i18n="footer">Ebraam Emad. All rights reserved.</span>
       </div>
       <div class="socials">
         <a
@@ -1501,7 +2066,13 @@
       </div>
     </footer>
 
-    <a class="to-top" id="to-top" href="#home" aria-label="Back to top" data-i18n-aria="a3">
+    <a
+      class="to-top"
+      id="to-top"
+      href="#home"
+      aria-label="Back to top"
+      data-i18n-aria="a3"
+    >
       <svg
         xmlns="http://www.w3.org/2000/svg"
         width="20"
