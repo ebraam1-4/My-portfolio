@@ -14,4 +14,8 @@ html.cursor-hover .cursor-dot i{transform:scale(.4)}
 /* pressed */
 html.cursor-down .cursor-ring i{transform:scale(.75)}
 html.cursor-hover.cursor-down .cursor-ring i{transform:scale(1.25)}
-@media (hover:none),(pointer:coarse){.cursor-dot,.cursor-ring{display:none}}
+/* touch: slightly larger ring + tap ripple */
+html.cursor-touch .cursor-ring i{width:46px;height:46px}
+.cursor-ripple{position:fixed;z-index:99998;pointer-events:none;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid var(--accent);animation:cursorRipple .55s ease-out forwards}
+@keyframes cursorRipple{from{transform:scale(.3);opacity:.85}to{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.cursor-ripple{display:none}}

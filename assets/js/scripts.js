@@ -152,7 +152,8 @@ if (contactForm) {
           }
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -6% 0px" },
+      // threshold 0: a very tall section (18 project cards stacked on a phone) can never be 8% visible
+      { threshold: 0, rootMargin: "0px 0px -6% 0px" },
     );
     reveals.forEach((el) => io.observe(el));
   } else {
