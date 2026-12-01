@@ -571,6 +571,8 @@ html[dir="rtl"] .socials {
   height: 100%;
   background: rgba(0, 0, 0, 0.65);
   display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
   align-items: center;
   justify-content: center;
   opacity: 0;
@@ -584,6 +586,8 @@ html[dir="rtl"] .socials {
 }
 
 .overlay-btn {
+  width: min(calc(100% - 2rem), 240px);
+  justify-content: center;
   background: var(--bg-color);
   color: var(--text-main);
   padding: 0.75rem 1.5rem;
@@ -592,6 +596,7 @@ html[dir="rtl"] .socials {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
   transform: translateY(20px);
   transition:
     transform 0.3s ease,
