@@ -1,11 +1,49 @@
 /* Language switcher + Arabic / RTL adjustments */
-.lang-toggle{background:transparent;color:inherit;font:inherit;font-weight:600;font-size:.85rem;line-height:1;cursor:pointer;padding:.5rem .8rem;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 25%,transparent);transition:background .2s}
-.lang-toggle:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
-html[lang="ar"] body,html[lang="ar"] button,html[lang="ar"] input,html[lang="ar"] textarea{font-family:"Cairo","Outfit",system-ui,sans-serif}
-html[lang="ar"] *{letter-spacing:0 !important;text-transform:none !important}
-html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3{line-height:1.35}
-html[lang="ar"] p{line-height:1.9}
-html[dir="rtl"] .hero-actions .btn-primary svg,html[dir="rtl"] #submitBtn svg{transform:scaleX(-1)}
-html[dir="rtl"] .info-details p[dir="ltr"]{text-align:right}
-html[dir="rtl"] input[type="email"]{direction:ltr;text-align:right}
-html[dir="rtl"] .scroll-progress{transform-origin:right center}
+.lang-toggle {
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.85rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  transition: background 0.2s;
+}
+.lang-toggle:hover {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+html[lang="ar"] body,
+html[lang="ar"] button,
+html[lang="ar"] input,
+html[lang="ar"] textarea {
+  font-family: "Cairo", "Outfit", system-ui, sans-serif;
+}
+html[lang="ar"] * {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3 {
+  line-height: 1.35;
+}
+html[lang="ar"] p {
+  line-height: 1.9;
+}
+html[dir="rtl"] .hero-actions .btn-primary svg,
+html[dir="rtl"] #submitBtn svg {
+  transform: scaleX(-1);
+}
+html[dir="rtl"] .info-details p[dir="ltr"] {
+  text-align: right;
+}
+html[dir="rtl"] input[type="email"] {
+  direction: ltr;
+  text-align: right;
+}
+html[dir="rtl"] .scroll-progress {
+  transform-origin: right center;
+}

@@ -5,7 +5,9 @@ const themeIcon = document.getElementById("theme-icon");
 const navbar = document.getElementById("navbar");
 
 // Theme Management
-const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches
+  ? "dark"
+  : "light";
 const savedTheme = localStorage.getItem("theme") || systemTheme;
 document.documentElement.setAttribute("data-theme", savedTheme);
 updateThemeIcon(savedTheme);
@@ -26,7 +28,8 @@ function updateThemeIcon(theme) {
       '<path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75ZM7.5 12a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM18.894 6.166a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59ZM21.75 12a.75.75 0 0 1-.75.75h-2.25a.75.75 0 0 1 0-1.5H21a.75.75 0 0 1 .75.75ZM17.834 18.894a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 1 0-1.061 1.06l1.59 1.591ZM12 18.75a.75.75 0 0 1 .75.75V21a.75.75 0 0 1-1.5 0v-1.5a.75.75 0 0 1 .75-.75ZM6.166 18.894a.75.75 0 0 1-1.06-1.06l1.59-1.591a.75.75 0 1 1 1.061 1.06l-1.59 1.591ZM2.25 12a.75.75 0 0 1 .75-.75H5.25a.75.75 0 0 1 0 1.5H3a.75.75 0 0 1-.75-.75ZM6.166 6.166a.75.75 0 0 1 1.06-1.06l1.59 1.591a.75.75 0 1 1-1.061 1.06l-1.59-1.591Z" />';
   } else {
     // Moon Icon
-    themeIcon.innerHTML = '<path fill-rule="evenodd" clip-rule="evenodd" d="M9.528 1.718a.75.75 0 0 1 .162.819A8.97 8.97 0 0 0 9 6a9 9 0 0 0 9 9 8.97 8.97 0 0 0 3.463-.69.75.75 0 0 1 .981.98 10.503 10.503 0 0 1-9.694 6.46c-5.799 0-10.5-4.7-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 0 1 .818.162Z" />';
+    themeIcon.innerHTML =
+      '<path fill-rule="evenodd" clip-rule="evenodd" d="M9.528 1.718a.75.75 0 0 1 .162.819A8.97 8.97 0 0 0 9 6a9 9 0 0 0 9 9 8.97 8.97 0 0 0 3.463-.69.75.75 0 0 1 .981.98 10.503 10.503 0 0 1-9.694 6.46c-5.799 0-10.5-4.7-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 0 1 .818.162Z" />';
   }
 }
 
@@ -71,9 +74,13 @@ const sectionLinks = navLinks.querySelectorAll("a");
 
 if (sections.length) {
   const updateActiveSection = () => {
-    const activeSection = [...sections]
-      .filter((section) => section.getBoundingClientRect().top <= navbar.offsetHeight + 120)
-      .pop() || sections[0];
+    const activeSection =
+      [...sections]
+        .filter(
+          (section) =>
+            section.getBoundingClientRect().top <= navbar.offsetHeight + 120,
+        )
+        .pop() || sections[0];
 
     sectionLinks.forEach((link) => {
       link.classList.toggle("active", link.hash === `#${activeSection.id}`);
@@ -128,13 +135,14 @@ if (contactForm) {
     const subject = encodeURIComponent(`Portfolio message from ${name}`);
     const body = encodeURIComponent(`${message}\n\n- ${name} (${email})`);
 
-    formStatus.textContent = window.i18n ? window.i18n.t("opening") : "Opening your email app...";
+    formStatus.textContent = window.i18n
+      ? window.i18n.t("opening")
+      : "Opening your email app...";
     formStatus.className = "form-status success";
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
     contactForm.reset();
   });
 }
-
 
 /* ===== Improvements ===== */
 (function () {
@@ -167,7 +175,9 @@ if (contactForm) {
       String(navLinks.classList.contains("active")),
     );
   mobileToggleBtn.addEventListener("click", syncExpanded);
-  navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", syncExpanded));
+  navLinks
+    .querySelectorAll("a")
+    .forEach((a) => a.addEventListener("click", syncExpanded));
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && navLinks.classList.contains("active")) {
       mobileToggleBtn.click();
@@ -185,13 +195,16 @@ if (contactForm) {
   // aria-current on the active nav link
   const markCurrent = () =>
     navLinks.querySelectorAll("a").forEach((a) => {
-      if (a.classList.contains("active")) a.setAttribute("aria-current", "true");
+      if (a.classList.contains("active"))
+        a.setAttribute("aria-current", "true");
       else a.removeAttribute("aria-current");
     });
   const mo = new MutationObserver(markCurrent);
-  navLinks.querySelectorAll("a").forEach((a) =>
-    mo.observe(a, { attributes: true, attributeFilter: ["class"] }),
-  );
+  navLinks
+    .querySelectorAll("a")
+    .forEach((a) =>
+      mo.observe(a, { attributes: true, attributeFilter: ["class"] }),
+    );
   markCurrent();
 
   // Keep the browser UI color in sync with the theme
@@ -200,7 +213,9 @@ if (contactForm) {
     if (!themeMeta) return;
     themeMeta.setAttribute(
       "content",
-      document.documentElement.getAttribute("data-theme") === "dark" ? "#070910" : "#f8f6f0",
+      document.documentElement.getAttribute("data-theme") === "dark"
+        ? "#070910"
+        : "#f8f6f0",
     );
   };
   new MutationObserver(syncThemeColor).observe(document.documentElement, {
@@ -221,7 +236,10 @@ if (contactForm) {
         b.setAttribute("aria-pressed", String(on));
       });
       cards.forEach((c) =>
-        c.classList.toggle("is-hidden", f !== "all" && c.dataset.category !== f),
+        c.classList.toggle(
+          "is-hidden",
+          f !== "all" && c.dataset.category !== f,
+        ),
       );
     });
   });
@@ -255,7 +273,8 @@ if (contactForm) {
   let ticking = false;
   const onScroll = () => {
     const max = document.documentElement.scrollHeight - window.innerHeight;
-    if (bar) bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
+    if (bar)
+      bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
     if (toTop) toTop.classList.toggle("show", window.scrollY > 700);
     ticking = false;
   };
@@ -271,7 +290,6 @@ if (contactForm) {
   );
   onScroll();
 })();
-
 
 /* ===== Smooth scrolling (Lenis) + scroll effects ===== */
 (function () {
