@@ -19,3 +19,9 @@ html.cursor-touch .cursor-ring i{width:46px;height:46px}
 .cursor-ripple{position:fixed;z-index:99998;pointer-events:none;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid var(--accent);animation:cursorRipple .55s ease-out forwards}
 @keyframes cursorRipple{from{transform:scale(.3);opacity:.85}to{transform:scale(2.4);opacity:0}}
 @media (prefers-reduced-motion:reduce){.cursor-ripple{display:none}}
+@media (max-width:1024px){
+  html.has-custom-cursor,
+  html.has-custom-cursor *:not(input):not(textarea):not(select):not(iframe){cursor:auto !important}
+  html.has-custom-cursor input,html.has-custom-cursor textarea{cursor:text !important}
+  .cursor-dot,.cursor-ring,.cursor-ripple{display:none !important}
+}
